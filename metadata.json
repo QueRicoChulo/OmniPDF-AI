@@ -1,0 +1,5 @@
+{
+  "name": "OmniPDF AI",
+  "description": "A comprehensive suite of intelligent tools for PDF documents. Chat with your PDFs, generate summaries, extract data, and create study quizzes using advanced Gemini AI models.",
+  "requestFramePermissions": []
+}
