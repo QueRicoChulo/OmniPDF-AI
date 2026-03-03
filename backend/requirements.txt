@@ -7,4 +7,4 @@ redis==5.0.1
 python-multipart==0.0.6
 ocrmypdf==16.0.2
 google-generativeai==0.3.2
-pypdf==4.0.1
+pypdf==6.7.5
